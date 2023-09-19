@@ -1,6 +1,6 @@
 # Navigation
 
-* [Get user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#get-user)
+* [Get user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#get-userme)
 * [Get all users](https://github.com/crazysparrow69/tododoo_backend/wiki/User#get-user)
 * [Sign up](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignup)
 * [Sign in](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignin)

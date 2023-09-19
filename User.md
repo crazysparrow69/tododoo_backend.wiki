@@ -205,7 +205,7 @@
 ### Expected exceptions
 ```
 400 {
-  "message": "Password is invalid",
+  "message": "Old password is invalid",
   "error": "Bad Request",
   "statusCode": 400
 }

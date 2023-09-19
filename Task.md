@@ -203,3 +203,25 @@
   "statusCode": 401
 }
 ```
+
+
+***
+
+
+## POST /task/stats
+### Authorization
+```Bearer <JWT AccessToken>```
+### Response
+```
+{
+  date: Date,
+  counter: number
+}[10]
+```
+### Expected exceptions
+```
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
+}
+```

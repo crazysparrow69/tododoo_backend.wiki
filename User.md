@@ -181,6 +181,10 @@
   "error": "Bad Request",
   "statusCode": 400
 }
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
+}
 ```
 
 
@@ -227,6 +231,10 @@
   ],
   "error": "Bad Request",
   "statusCode": 400
+}
+401 {
+  "message": "Unauthorized",
+  "statusCode": 401
 }
 ```
 

@@ -30,6 +30,8 @@
   "statusCode": 401
 }
 ```
+
+
 ***
 
 
@@ -102,6 +104,7 @@
 
 ***
 
+
 ## POST /user/signin
 ### Request options
 ``` 
@@ -131,6 +134,9 @@
   "statusCode": 400
 }
 ```
+
+
+***
 
 
 ## PATCH /user
@@ -170,6 +176,51 @@
   "message": [
     "email must be longer than or equal to 1 and shorter than or equal to 100 characters",
     "email must be an email"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
+```
+
+
+***
+
+
+## POST /user/password
+### Request options
+``` 
+{
+ body: {
+    oldPassword: string,
+    newPassword: string
+  }
+} 
+```
+### Response
+```
+200 Ok
+```
+### Expected exceptions
+```
+400 {
+  "message": "Password is invalid",
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "oldPassword must be longer than or equal to 6 characters",
+    "oldPassword must be a string",
+    "newPassword must be longer than or equal to 6 characters",
+    "newPassword must be a string"
+  ],
+  "error": "Bad Request",
+  "statusCode": 400
+}
+400 {
+  "message": [
+    "oldPassword must be shorter than or equal to 20 characters",
+    "newPassword must be shorter than or equal to 20 characters"
   ],
   "error": "Bad Request",
   "statusCode": 400

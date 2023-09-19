@@ -5,6 +5,7 @@
 * [Create task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#post-task)
 * [Update task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#patch-taskid)
 * [Delete task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#delete-taskid)
+* [Get statistics](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#post-taskstats)
 
 ## GET /task/:id
 ### Authorization

@@ -4,7 +4,7 @@
 * [Get all categories](https://github.com/crazysparrow69/tododoo_backend/wiki/Category#get-category)
 * [Create category](https://github.com/crazysparrow69/tododoo_backend/wiki/Category#post-category)
 * [Update category](https://github.com/crazysparrow69/tododoo_backend/wiki/Category#patch-categoryid)
-* [Delete category](https://github.com/crazysparrow69/tododoo_backend/wiki/Category#delete-category)
+* [Delete category](https://github.com/crazysparrow69/tododoo_backend/wiki/Category#delete-categoryid)
 
 ## GET /category/:id
 ### Authorization

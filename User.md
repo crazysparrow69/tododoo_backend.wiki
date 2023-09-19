@@ -17,9 +17,9 @@
   _id: ObjectId,
   username: string,
   email: string,
-  tasks: ObjectId{ref: Task}[],
-  categories: ObjectId{ref: Category}[],
-  avatar: ObjectId{ref: Avatar},
+  tasks: Task[],
+  categories: Category[],
+  avatar: Avatar,
   createdAt: Date,
   updatedAt: Date
 }

@@ -1,7 +1,7 @@
 # Navigation
 
 * [Get avatar](https://github.com/crazysparrow69/tododoo_backend/wiki/Image#get-imageavatar)
-* [Create avatar](https://github.com/crazysparrow69/tododoo_backend/wiki/Image#get-imageavatar)
+* [Create avatar](https://github.com/crazysparrow69/tododoo_backend/wiki/Image#post-imageavatar)
 
 ## GET /image/avatar
 ### Authorization

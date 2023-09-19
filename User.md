@@ -5,6 +5,7 @@
 * [Sign up](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignup)
 * [Sign in](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignin)
 * [Update user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#patch-user)
+* [Change password](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-userpassword)
 * [Delete user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#delete-user)
 
 ## GET /user/me

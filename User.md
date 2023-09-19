@@ -4,8 +4,8 @@
 * [Get all users](https://github.com/crazysparrow69/tododoo_backend/wiki/User#get-user)
 * [Sign up](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignup)
 * [Sign in](https://github.com/crazysparrow69/tododoo_backend/wiki/User#post-usersignin)
-* [Update user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#patch-useruserid)
-* [Delete user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#delete-useruserid)
+* [Update user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#patch-user)
+* [Delete user](https://github.com/crazysparrow69/tododoo_backend/wiki/User#delete-user)
 
 ## GET /user/me
 ### Authorization

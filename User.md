@@ -187,6 +187,8 @@
 
 
 ## POST /user/password
+### Authorization
+```Bearer <JWT AccessToken>```
 ### Request options
 ``` 
 {

@@ -21,6 +21,7 @@
   dateOfCompletion: Date | null,
   links: string[],
   deadline: Date | null,
+  subtasks: ObjectId{ref: Subtask}[],
   userId: ObjectId{ref: User},
   createdAt: Date,
   updatedAt: Date
@@ -59,7 +60,10 @@
   deadline: Date | null,
   userId: ObjectId{ref: User},
   createdAt: Date,
-  updatedAt: Date
+  updatedAt: Date,
+  subtasks?: ObjectId{ref: Subtask}[],
+  assigneeId?: ObjectId{ref: User},
+  rejected?: boolean,
 }[]
 ```
 ### Expected exceptions
@@ -100,6 +104,7 @@
   dateOfCompletion: Date | null,
   links: string[],
   deadline: Date | null,
+  subtasks: ObjectId{ref: Subtask}[],
   userId: ObjectId{ref: User},
   _id: ObjectId,
   createdAt: Date,
@@ -159,6 +164,7 @@
   dateOfCompletion: Date | null,
   links: string[],
   deadline: Date | null,
+  subtasks: ObjectId{ref: Subtask}[],
   userId: ObjectId{ref: User},
   createdAt: Date,
   updatedAt: Date

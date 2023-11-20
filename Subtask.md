@@ -1,8 +1,8 @@
 # Navigation
 
-* [Create task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#post-task)
-* [Update task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#patch-taskid)
-* [Delete task](https://github.com/crazysparrow69/tododoo_backend/wiki/Task#delete-taskid)
+* [Create subtask](https://github.com/crazysparrow69/tododoo_backend/wiki/Subtask#post-taskidsubtask)
+* [Update subtask](https://github.com/crazysparrow69/tododoo_backend/wiki/Subtask#patch-tasksubtaskid)
+* [Delete subtask](https://github.com/crazysparrow69/tododoo_backend/wiki/Subtask#delete-tasksubtaskid)
 
 ## POST /task/:id/subtask
 ### Authorization

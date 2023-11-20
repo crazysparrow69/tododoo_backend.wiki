@@ -39,15 +39,25 @@
 ## GET /user
 ### Authorization
 ```Bearer <JWT AccessToken>```
+### Query params
+{
+  username: string,
+  page: number,
+  limit: number,
+}
 ### Response body
 ```
 {
-  _id: ObjectId,
-  username: string,
-  avatar: ObjectId{ref: Avatar},
-  createdat: string,
-  updatedAt: string
-}[]
+  foundUsers: {
+    _id: ObjectId,
+    username: string,
+    avatar: ObjectId{ref: Avatar},
+    createdat: string,
+    updatedAt: string
+  }[],
+  page: number,
+  totalPages: number,
+}
 ```
 ### Expected exceptions
 ```

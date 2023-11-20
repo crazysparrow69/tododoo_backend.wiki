@@ -62,6 +62,7 @@
   createdAt: Date,
   updatedAt: Date,
   subtasks?: ObjectId{ref: Subtask}[],
+  taskId?: ObjectId{ref: Task},
   assigneeId?: ObjectId{ref: User},
   rejected?: boolean,
 }[]

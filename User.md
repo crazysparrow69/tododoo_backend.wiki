@@ -40,11 +40,13 @@
 ### Authorization
 ```Bearer <JWT AccessToken>```
 ### Query params
+```
 {
   username: string,
   page: number,
   limit: number,
 }
+```
 ### Response body
 ```
 {
